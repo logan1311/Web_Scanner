@@ -1,14 +1,14 @@
-Web Vulnerability Scanner
+# Web Vulnerability Scanner
 
-A Simple web application security scanner designed for authorized penetration testing and bug bounty hunting.
+## A Simple web application security scanner designed for authorized penetration testing and bug bounty hunting.
 
-🚨 Legal Disclaimer
+##🚨 Legal Disclaimer
 
 WARNING: This tool is designed for legitimate security testing purposes only. Use only on systems you own or have explicit written permission to test.
 
 Unauthorized scanning may violate laws and regulations. The developers are not responsible for misuse.
 
-🛠 Installation
+##🛠 Installation
 Prerequisites
 
     Python 3.8+
@@ -16,7 +16,7 @@ Prerequisites
     PowerShell (Windows)
 
     curl
-Setup
+##Setup
 bash
 
 git clone https://github.com/your-org/](https://github.com/logan1311/Web_Scanner/web-scanner.git
@@ -24,15 +24,13 @@ cd web-scanner
 pip install -r requirements.txt
 
 
-Basic Scan
+##Basic Scan
 bash
 
 python scanner.py --target https://example.com --output scan_report.html
 
 
-pollution"
-
-📊 Test Types
+##📊 Test Types
 1. Command Injection
 
     Tests for OS command execution vulnerabilities
@@ -65,7 +63,7 @@ pollution"
 
     Adaptive payload generation
 
-📝 Output Reports
+##📝 Output Reports
 
 The scanner generates comprehensive reports in multiple formats:
 
@@ -77,7 +75,7 @@ The scanner generates comprehensive reports in multiple formats:
 
     Technical Details - In-depth technical analysis for developers
 
-🎯 Use Cases
+##🎯 Use Cases
 Bug Bounty Hunting
 bash
 
@@ -116,6 +114,7 @@ python scanner.py --target ${APP_URL} --output security_scan.html
 
     Submit a pull request
 
-📄 License
+#📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
